@@ -1,5 +1,3 @@
-# Maven BOM Provider
-
 The Maven BOM provider sources versions from the dependencyManagement section of a Maven BOM.
 
 As noted in the [file-based providers](https://github.com/nebula-plugins/nebula-dependency-recommender/wiki/File-Based-Providers) documentation, Maven BOM providers can be loaded from local files, URIs, URLs, dependency artifacts, and the plain `InputStream`.
