@@ -20,3 +20,23 @@ dependencies {
    compile 'org.springframework:spring-core'
 }
 ```
+
+Here is an example to select version recommendations from a database:
+
+```groovy
+apply plugin: 'java'
+apply plugin: 'nebula-dependency-recommender'
+
+def sql = Sql.newInstance( 'jdbc:jtds:sqlserver://serverName/dbName-CLASS;domain=domainName', 'username', 'password', 'net.sourceforge.jtds.jdbc.Driver' )
+
+dependencyRecommendations {
+   add { org, name ->
+      sql.firstRow("select version from recommendations where org = '$org' and name = '$name'").version
+   }
+}
+
+dependencies {
+   compile 'commons-logging:commons-logging'
+   ...
+}
+```
