@@ -12,7 +12,7 @@ apply plugin: 'java'
 apply plugin: 'nebula-dependency-recommender'
 
 dependencyRecommendations {
-   add { 'latest.release' }
+   add { org, name -> 'latest.release' }
 }
 
 dependencies {
