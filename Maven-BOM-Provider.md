@@ -1,5 +1,3 @@
-# Maven BOM Provider
-
 The Maven BOM provider sources versions from the dependencyManagement section of a Maven BOM.
 
 ```groovy
