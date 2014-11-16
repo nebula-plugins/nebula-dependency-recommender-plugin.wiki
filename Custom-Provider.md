@@ -5,7 +5,7 @@ The custom provider allows for complete control over the version recommendation 
 * provided by a custom web service
 * always represented by a single fixed version
 
-## Selecting `latest.release` for every dependency without a version
+### Selecting `latest.release` for every dependency without a version
 
 ```groovy
 apply plugin: 'java'
@@ -21,7 +21,7 @@ dependencies {
 }
 ```
 
-## Selecting versions from a recommendations database
+### Selecting versions from a recommendations database
 
 ```groovy
 apply plugin: 'java'
