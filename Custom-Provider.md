@@ -21,7 +21,7 @@ dependencies {
 }
 ```
 
-Here is an example to select version recommendations from a database:
+Here is an example of using the custom provider to select version recommendations from a database:
 
 ```groovy
 apply plugin: 'java'
