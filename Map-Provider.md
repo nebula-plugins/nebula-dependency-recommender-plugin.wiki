@@ -9,7 +9,7 @@ dependencyRecommendations {
 }
 ```
 
-## Recursive variable definition, wildcard matches
+### Recursive variable definition, wildcard matches
 
 ```groovy
 dependencyRecommendations {
