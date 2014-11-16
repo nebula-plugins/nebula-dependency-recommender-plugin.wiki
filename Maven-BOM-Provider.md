@@ -47,7 +47,7 @@ Our fictitious BOM looks like this:
 </project>
 ```
 
-## Evaluating properties in a BOM
+### Evaluating properties in a BOM
 
 Gradle project properties are used as a source during Maven's property resolution process. If the BOM is written to use properties for its versions, you may specify a version through Gradle project properties.
 
