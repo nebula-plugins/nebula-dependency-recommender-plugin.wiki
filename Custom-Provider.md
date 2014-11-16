@@ -27,6 +27,8 @@ Here is an example to select version recommendations from a database:
 apply plugin: 'java'
 apply plugin: 'nebula-dependency-recommender'
 
+import groovy.sql.Sql
+
 def sql = Sql.newInstance( 'jdbc:jtds:sqlserver://serverName/dbName-CLASS;domain=domainName', 
    'username', 'password', 'net.sourceforge.jtds.jdbc.Driver' )
 
