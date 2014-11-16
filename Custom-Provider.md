@@ -13,10 +13,6 @@ apply plugin: 'nebula-dependency-recommender'
 
 dependencyRecommendations {
    add { org, name -> 'latest.release' }
-   add { org, name ->
-      /* execute some database query to retrieve version */
-      return version
-   }
 }
 
 dependencies {
