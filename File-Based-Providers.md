@@ -25,11 +25,11 @@ dependencyRecommendations {
 }
 ```
 
-## Repository artifacts
+### Repository artifacts
 
 In the case of a repository artifact, the artifact should be specified using artifact only notation.  An artifact only notation ([Gradle Documentation 51.4.1.2](http://www.gradle.org/docs/current/userguide/dependency_management.html)) creates a module dependency which downloads only the artifact file with the specified extension. Existing module descriptors are ignored. 
 
 The plugin uses the repositories specified in the `repositories { }` block in your project to attempt to locate the artifact.  In the example, the plugin would be searching `mavenCentral()` for the files.
 
-### Extensions
+#### Extensions
 Notice the suffix on the artifact notation `sample:recommendations:1.1@txt` .  Since properties files do not have an 'expected' file extension, you must tell the plugin which extension to look for.  The Maven BOM provider automatically appends `@pom` if you do not.  Similarly, the Dependency Lock provider automatically appends `@lock` if you do not.
