@@ -16,7 +16,7 @@ dependencyRecommendations {
    mavenBom file: '/folder/sample-bom-1.0.pom'
    mavenBom uri: 'http://somewhere/sample-bom-1.0.pom'
 
-   propertiesFile module: 'sample:sample-props:1.0'
+   propertiesFile module: 'sample:sample-props:1.0@props'
    propertiesFile url: new URL('http://somewhere/sample.props')
    propertiesFile file: file('sample.props')
    
@@ -32,4 +32,4 @@ In the case of a repository artifact, the artifact should be specified using art
 The plugin uses the repositories specified in the `repositories { }` block in your project to attempt to locate the artifact.  In the example, the plugin would be searching `mavenCentral()` for the files.
 
 #### Extensions
-Notice the suffix on the artifact notation `sample:recommendations:1.1@txt` .  Since properties files do not have an 'expected' file extension, you must tell the plugin which extension to look for.  The Maven BOM provider automatically appends `@pom` if you do not.  Similarly, the Dependency Lock provider automatically appends `@lock` if you do not.
+Notice the suffix on the artifact notation `sample:sample-props:1.0@props` .  Since properties files do not have an 'expected' file extension, you must tell the plugin which extension to look for.  The Maven BOM provider automatically appends `@pom` if you do not.  Similarly, the Dependency Lock provider automatically appends `@lock` if you do not.
