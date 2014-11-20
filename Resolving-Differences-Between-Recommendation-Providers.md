@@ -1,6 +1,3 @@
-
-## Resolving differences between recommendation providers
-
 By default, recommendation providers are queried for recommendations in FIFO order.
 
 ```groovy
