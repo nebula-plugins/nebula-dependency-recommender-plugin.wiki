@@ -9,7 +9,7 @@ apply plugin: 'nebula-dependency-recommender'
 repositories { ivy { ... } }
 
 dependencyRecommendations {
-   mavenBom module: 'sample:sample:1.0'
+   ivyXml module: 'sample:sample:1.0'
 }
 
 dependencies {
