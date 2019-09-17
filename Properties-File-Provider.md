@@ -7,7 +7,7 @@ apply plugin: 'java'
 apply plugin: 'nebula-dependency-recommender'
 
 dependencyRecommendations {
-   propertiesFile file: 'recommendations.props'
+   propertiesFile file: file('recommendations.props')
 }
 ```
 
